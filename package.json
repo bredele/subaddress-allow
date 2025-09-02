@@ -1,8 +1,8 @@
 {
   "name": "@bredele/subaddress-allow",
   "version": "1.0.0",
-  "description": "Allow emails subadressing using allow list.",
-  "main": "dist/cjs/index.js",
+  "description": "Conditionally allow email subaddressing using allow lists or custom async functions.",
+  "main": "./dist/cjs/index.js",
   "scripts": {
     "test": "node --test dist/cjs/**/*.test.js",
     "build": "cmplr --type-check"
@@ -32,4 +32,16 @@
   "publishConfig": {
     "access": "public"
   },
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ]
 }
