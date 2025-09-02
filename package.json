@@ -1,0 +1,35 @@
+{
+  "name": "@bredele/subaddress-allow",
+  "version": "1.0.0",
+  "description": "Allow emails subadressing using allow list.",
+  "main": "dist/cjs/index.js",
+  "scripts": {
+    "test": "node --test dist/cjs/**/*.test.js",
+    "build": "cmplr --type-check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bredele/subaddress-allow.git"
+  },
+  "keywords": [
+    "sudaddress",
+    "allow",
+    "email"
+  ],
+  "author": "Olivier Wietrich",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/bredele/subaddress-allow/issues"
+  },
+  "homepage": "https://github.com/bredele/subaddress-allow#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "cmplr": "^1.3.0"
+  },
+  "dependencies": {
+    "@bredele/subaddress": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+}
